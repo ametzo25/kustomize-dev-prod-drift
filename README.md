@@ -21,15 +21,13 @@ oc kustomize overlays/dev
 oc kustomize overlays/prod
 ```
 
-## Apply to a namespace:
-
+Apply to a namespace:
 ```bash
 oc apply -k overlays/dev -n my-app-dev
 oc apply -k overlays/prod -n my-app-prod
 ```
 
-## Compare dev vs prod drift instantly:
-
+Compare dev vs prod drift instantly:
 ```bash
 diff -u <(oc kustomize overlays/dev) <(oc kustomize overlays/prod)
 ```
